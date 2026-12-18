@@ -21,6 +21,7 @@ test("Browser information methods", async ({browser})=>{
     const contextBroswer = browser.contexts();
 
     // 5) browser.newContext()
+    browser.newContext();
 
 
 
