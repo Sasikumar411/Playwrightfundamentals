@@ -20,6 +20,8 @@ test("Browser information methods", async ({browser})=>{
     // 4) browser.contexts()
     const contextBroswer = browser.contexts();
 
+    // 5) browser.newContext()
+
 
 
 });
